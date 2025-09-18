@@ -1,0 +1,66 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="Rejestrkarny.MainPage">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="30,0"
+            Spacing="25">
+            <Grid ColumnDefinitions="*,*">
+                <Image
+                    Source="dotnet_bot.png"
+                    Grid.Column="0"
+                    HeightRequest="100"
+                    HorizontalOptions="End" VerticalOptions="End"
+                />
+                <Label Text="LOGO" HorizontalOptions="Start" VerticalOptions="Center" Grid.Column="1" FontSize="Header" />
+            </Grid>
+            <Label
+                Text="Zaloguj się"
+                Style="{StaticResource Headline}"
+                SemanticProperties.HeadingLevel="Level1" 
+                WidthRequest="300"
+                HorizontalOptions="Center"/>
+            <Entry x:Name="email" Placeholder="Adres e-mail"
+                   WidthRequest="300"
+                   HorizontalOptions="Center"/>
+            <Entry x:Name="haslo1" Placeholder="Hasło" IsPassword="True" 
+                   WidthRequest="300"
+HorizontalOptions="Center"/>
+            <Entry x:Name="haslo2" Placeholder="Powtórz hasło" IsPassword="True"
+                   WidthRequest="300"
+HorizontalOptions="Center"/>
+
+            <Button
+                Text="Zaloguj się" 
+                Clicked="OnCounterClicked"
+                WidthRequest="300"
+                HorizontalOptions="Center"
+                />
+            <Button
+    Text="Nie pamiętasz hasła?" 
+    Clicked="OnHaslo"
+    WidthRequest="300"
+    HorizontalOptions="Center"
+                BackgroundColor="White"
+                TextColor="Black"
+    />
+            <Grid ColumnDefinitions="300" HorizontalOptions="Center">
+                <BoxView Grid.Column="0" Color="Gray" WidthRequest="300" HeightRequest="2"/>
+                <Label HorizontalOptions="Center" Text="lub zaloguj sie przez" Grid.Column="0" TextColor="Gray" BackgroundColor="White"/>
+                
+            </Grid>
+            <Grid ColumnDefinitions="50,50,50" HorizontalOptions="Center">
+                <Image
+Source="a.png" Grid.Column="0"/>
+                <Image
+Source="b.png" Grid.Column="1"/>
+                <Image
+Source="c.png" Grid.Column="2" />
+            </Grid>
+            <Label Text="Załóż nowe konto" TextColor="DarkTurquoise" HorizontalOptions="Center"/>
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
